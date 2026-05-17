@@ -141,5 +141,3 @@ MCP communication enables a **clean separation between orchestration and executi
 *   The system remains **flexible, scalable, and easy to extend**
 
 ***
-
-If you want, I can convert this into **Notion notes / flashcards / diagram** for quick revision.

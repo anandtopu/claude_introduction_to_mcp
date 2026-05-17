@@ -323,11 +323,3 @@ You need to:
 > **MCP enables applications to interact with external tools through a standardized, decoupled protocol—eliminating the need for custom integrations and enabling scalable, modular architectures.**
 
 ***
-
-If you want, I can convert this into:
-
-*   **Interview Q\&A format**
-*   **Architecture diagram**
-*   **Comparison with APIs/plugins/microservices**
-
-Just tell me 👍

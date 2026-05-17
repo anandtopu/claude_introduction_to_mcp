@@ -244,5 +244,3 @@ Because:
 > **Discover → Call → Use tools dynamically via MCP**
 
 ***
-
-If you want, I can draw a **visual architecture diagram or compare MCP vs APIs vs plugins** for interview prep.
